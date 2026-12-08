@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "run": {
+    "run_id": "48009590233",
+    "run_attempt": 1,
+    "workflow": "e2e-stock-market-join.yml",
+    "trigger": "schedule",
+    "runner": "ubuntu-latest",
+    "started_at": "2026-12-08T07:23:51Z",
+    "finished_at": "2026-12-08T07:24:23Z",
+    "url": "https://github.com/drasi-project/test-infra/actions/runs/48009590233"
+  },
+  "versions": {
+    "test_infra_sha": "fcd23ea15a2666b10418dea243508c790defeaf1",
+    "drasi_server_version": "0.2.4",
+    "drasi_server_tag": "latest"
+  },
+  "dimensions": {
+    "scenario": "stock_market",
+    "variant": "drasi_server_http_grpc_join",
+    "target": "drasi_server",
+    "transport": "http_grpc"
+  },
+  "status": "success",
+  "determinism": "not_applicable",
+  "reactions": [
+    {
+      "reaction_id": "watchlist-prices",
+      "status": "Stopped",
+      "records": 75000,
+      "duration_s": 15.77,
+      "records_per_sec": 4755.7,
+      "determinism": "not_applicable"
+    }
+  ],
+  "totals": {
+    "records": 75000,
+    "duration_s": 15.77,
+    "records_per_sec": 4755.7
+  }
+}
