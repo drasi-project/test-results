@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "run": {
+    "run_id": "48737555807",
+    "run_attempt": 1,
+    "workflow": "stock-market-azure.yml",
+    "trigger": "schedule",
+    "runner": "azure-ephemeral-Standard_D4s_v6-Premium_LRS-128gb",
+    "started_at": "2026-12-11T08:05:51Z",
+    "finished_at": "2026-12-11T08:17:56Z",
+    "url": "https://github.com/drasi-project/test-infra/actions/runs/48737555807"
+  },
+  "versions": {
+    "test_infra_sha": "83be90ace5e7394b6eab21722cfb51305f97d1f6",
+    "drasi_server_version": "0.2.4",
+    "drasi_server_tag": "latest"
+  },
+  "dimensions": {
+    "scenario": "stock_market",
+    "variant": "drasi_server_http_grpc_join_adaptive"
+  },
+  "status": "success",
+  "determinism": "not_applicable",
+  "reactions": [
+    {
+      "reaction_id": "watchlist-prices",
+      "status": "Stopped",
+      "records": 75000,
+      "duration_s": 15.4,
+      "records_per_sec": 4870.4,
+      "determinism": "not_applicable"
+    }
+  ],
+  "totals": {
+    "records": 75000,
+    "duration_s": 15.4,
+    "records_per_sec": 4870.4
+  }
+}
