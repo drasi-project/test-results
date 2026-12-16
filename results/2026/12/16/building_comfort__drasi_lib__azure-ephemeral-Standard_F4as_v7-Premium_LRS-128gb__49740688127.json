@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "run": {
+    "run_id": "49740688127",
+    "run_attempt": 1,
+    "workflow": "building-comfort-azure.yml",
+    "trigger": "schedule",
+    "runner": "azure-ephemeral-Standard_F4as_v7-Premium_LRS-128gb",
+    "started_at": "2026-12-16T07:38:58Z",
+    "finished_at": "2026-12-16T07:50:57Z",
+    "url": "https://github.com/drasi-project/test-infra/actions/runs/49740688127"
+  },
+  "versions": {
+    "test_infra_sha": "83be90ace5e7394b6eab21722cfb51305f97d1f6"
+  },
+  "dimensions": {
+    "scenario": "building_comfort",
+    "variant": "drasi_lib",
+    "target": "drasi_lib",
+    "transport": "in_process"
+  },
+  "status": "failure",
+  "determinism": "fail",
+  "reactions": [
+    {
+      "reaction_id": "building-comfort-floor-agg",
+      "status": "Stopped",
+      "records": 45000,
+      "duration_s": 5.93,
+      "records_per_sec": 7589.2,
+      "sha256": "5a668b0eb070add162d5ca8b7e311d86ae332940cb177a140bc4b40a8de38b25",
+      "determinism": "fail"
+    },
+    {
+      "reaction_id": "building-comfort",
+      "status": "Stopped",
+      "records": 95000,
+      "duration_s": 5.68,
+      "records_per_sec": 16711.5,
+      "sha256": "37ee92207eb43f94b3f04b3aed1dbb68eb80b447d9e5dda7ec911577a6fbeb20",
+      "determinism": "fail"
+    }
+  ],
+  "totals": {
+    "records": 140000,
+    "duration_s": 5.93,
+    "records_per_sec": 23609.3
+  }
+}
